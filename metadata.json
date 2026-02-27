@@ -1,0 +1,8 @@
+{
+  "name": "CANN.ON.AI STUDIOS - The Bacteria Hardening",
+  "description": "An all-in-one video, audio, and image creation deck focused on efficiency, structured intelligence, and 'bacteria-like' optimization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
